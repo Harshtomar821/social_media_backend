@@ -1,0 +1,28 @@
+{"level":"info","message":"API Gateway is running on port 3000","timestamp":"2026-03-08T09:43:03.624Z"}
+{"level":"info","message":"identity service are running at port undefined","timestamp":"2026-03-08T09:43:03.630Z"}
+{"level":"info","message":"Redis is running at redis://localhost:6379","timestamp":"2026-03-08T09:43:03.630Z"}
+{"level":"info","message":"API Gateway is running on port 3000","timestamp":"2026-03-08T09:43:26.132Z"}
+{"level":"info","message":"identity service are running at port undefined","timestamp":"2026-03-08T09:43:26.149Z"}
+{"level":"info","message":"Redis is running at redis://localhost:6379","timestamp":"2026-03-08T09:43:26.150Z"}
+{"level":"info","message":"API Gateway is running on port 3000","timestamp":"2026-03-08T09:44:36.858Z"}
+{"level":"info","message":"identity service are running at port http://localhost:3001","timestamp":"2026-03-08T09:44:36.873Z"}
+{"level":"info","message":"Redis is running at redis://localhost:6379","timestamp":"2026-03-08T09:44:36.875Z"}
+{"level":"info","message":"API Gateway is running on port 3000","timestamp":"2026-03-08T13:24:51.326Z"}
+{"level":"info","message":"identity service are running at port http://localhost:3001","timestamp":"2026-03-08T13:24:51.336Z"}
+{"level":"info","message":"Redis is running at redis://localhost:6379","timestamp":"2026-03-08T13:24:51.337Z"}
+{"level":"info","message":"POST /v1/auth/register","timestamp":"2026-03-08T13:27:50.715Z"}
+{"level":"info","message":"Request Body: {\"username\":\"Harsh3\",\"email\":\"harsh3@gmail.com\",\"password\":\"123456\"}","timestamp":"2026-03-08T13:27:50.717Z"}
+{"level":"error","message":"Proxy error: ","timestamp":"2026-03-08T13:27:50.758Z"}
+{"level":"info","message":"proxy Request URL: /v1/auth/register","timestamp":"2026-03-08T13:27:50.761Z"}
+{"level":"info","message":"POST /v1/auth/register","timestamp":"2026-03-08T13:30:46.878Z"}
+{"level":"info","message":"Request Body: {\"username\":\"Harsh3\",\"email\":\"harsh3@gmail.com\",\"password\":\"123456\"}","timestamp":"2026-03-08T13:30:46.879Z"}
+{"level":"info","message":"API Gateway is running on port 3000","timestamp":"2026-03-08T13:31:54.044Z"}
+{"level":"info","message":"identity service are running at port http://localhost:3001","timestamp":"2026-03-08T13:31:54.049Z"}
+{"level":"info","message":"Redis is running at redis://localhost:6379","timestamp":"2026-03-08T13:31:54.050Z"}
+{"level":"info","message":"POST /v1/auth/register","timestamp":"2026-03-08T13:32:02.862Z"}
+{"level":"info","message":"Request Body: {\"username\":\"Harsh3\",\"email\":\"harsh3@gmail.com\",\"password\":\"123456\"}","timestamp":"2026-03-08T13:32:02.865Z"}
+{"level":"info","message":"API Gateway is running on port 3000","timestamp":"2026-03-08T13:33:55.000Z"}
+{"level":"info","message":"identity service are running at port http://localhost:3001","timestamp":"2026-03-08T13:33:55.006Z"}
+{"level":"info","message":"Redis is running at redis://localhost:6379","timestamp":"2026-03-08T13:33:55.008Z"}
+{"level":"info","message":"POST /v1/auth/register","timestamp":"2026-03-08T13:34:04.188Z"}
+{"level":"info","message":"Request Body: {\"username\":\"Harsh3\",\"email\":\"harsh3@gmail.com\",\"password\":\"123456\"}","timestamp":"2026-03-08T13:34:04.189Z"}

@@ -1,0 +1,82 @@
+
+              ---Documentaation for identity service ---
+
+1. Joi Validation
+
+First we use Joi validation to check user inputs.
+Before the server processes any request, Joi verifies that all credentials like email, password, etc. are in the correct format.
+
+If something is wrong, the request is rejected immediately.
+This helps prevent errors and keeps invalid or malicious data out of the system.
+
+2. Logging
+
+Next we use a logging system.
+
+Logs create an external file where all errors and important events are recorded. This helps developers track what went wrong and makes debugging much easier in the future.
+
+3. Express Server
+
+We use the Express framework to create our server.
+
+Express handles routes and manages HTTP requests such as user registration, login, and other API endpoints.
+
+4. Database with Mongoose
+
+We use Mongoose to connect our application with MongoDB.
+
+It helps us define schemas and perform database operations like creating, reading, updating, and deleting user data.
+
+5. Password Security with Bcrypt
+
+User passwords should never be stored as plain text.
+
+So we use bcrypt to hash passwords before saving them in the database. This keeps user credentials secure even if the database is compromised.
+
+6. Authentication with JWT
+
+After a successful login, we generate a JWT token.
+
+This token is sent with future requests to verify the user's identity and protect private routes from unauthorized access.
+
+7. CORS
+
+We use CORS to allow communication between the frontend and backend when they are running on different domains or ports.
+
+8. Dotenv
+
+Dotenv is used to manage environment variables such as database URLs and secret keys.
+
+This keeps sensitive information secure and prevents it from being exposed in the code.
+
+9. Nodemon
+
+During development we use nodemon.
+
+It automatically restarts the server whenever we make changes to the code, which saves time and improves the development workflow.
+
+10. Helmet
+
+Helmet adds security headers to our application.
+
+These headers help protect the app from common attacks like cross-site scripting (XSS) and clickjacking.
+
+11. Rate Limiter
+
+We use rate limiting to restrict the number of requests a user can make in a certain time.
+
+This protects the server from abuse and helps prevent DDoS attacks.
+
+12. Why Use Redis with Rate Limiter
+
+If we store rate limit data in memory, it resets whenever the server restarts.
+
+But when we use Redis, the request count is stored externally and stays even if the server restarts. This makes the system more reliable.
+
+13. Express Rate Limiter Example
+
+Rate limiting can also be applied to specific routes.
+
+For example, if a user sends more than 5 register requests within 10 minutes, they will be temporarily blocked.
+
+This prevents misuse of sensitive APIs like login or registration.
